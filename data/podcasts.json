@@ -1,7 +1,484 @@
 {
-  "lastUpdated": "2026-12-27T15:31:49.228Z",
+  "lastUpdated": "2026-12-30T18:10:58.582Z",
   "totalPodcasts": 96,
   "podcasts": [
+    {
+      "name": "Inside Winemaking - the art and science of growing grapes and crafting wine",
+      "author": "Jim Duane: Winemaker, Grape-grower, and Wine Educator",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/de/36/2c/de362c99-57f1-5dec-2139-534327421fba/mza_12479071518656272860.png/600x600bb.jpg",
+      "description": "",
+      "categories": [
+        "Winemaking & Viticulture"
+      ],
+      "regions": [],
+      "episodes": [
+        {
+          "title": "228: Jeff Owens - Angelo Owens Wines",
+          "pubDate": "Wed, 30 Dec 2026 09:00:00 +0000",
+          "duration": "56:17",
+          "audioUrl": "https://traffic.libsyn.com/secure/insidewinemaking/Inside_Winemaking_228_Jeff_Owens_-_Angelo_Owens_Wines.mp3?dest-id=208658"
+        },
+        {
+          "title": "227: Jan Krupp - Krupp Brothers",
+          "pubDate": "Tue, 15 Dec 2026 09:00:00 +0000",
+          "duration": "01:02:07",
+          "audioUrl": "https://traffic.libsyn.com/secure/insidewinemaking/Inside_Winemaking_227_Jan_Krupp_-_Krupp_Brothers.mp3?dest-id=208658"
+        },
+        {
+          "title": "226 Richie Allen - Rombauer Vineyards",
+          "pubDate": "Tue, 01 Dec 2026 09:00:00 +0000",
+          "duration": "56:03",
+          "audioUrl": "https://traffic.libsyn.com/secure/insidewinemaking/Inside_Winemaking_226_Richie_Allen_-_Rombauer_Vineyards.mp3?dest-id=208658"
+        },
+        {
+          "title": "225: Masatoshi Max Hara - Peake Ranch",
+          "pubDate": "Tue, 17 Nov 2026 09:00:00 +0000",
+          "duration": "59:58",
+          "audioUrl": "https://traffic.libsyn.com/secure/insidewinemaking/Inside_Winemaking_225_Masatoshi_Max_Hara_-_Peake_Ranch.mp3?dest-id=208658"
+        },
+        {
+          "title": "224: Fermentation Step by Step",
+          "pubDate": "Tue, 27 Oct 2026 09:00:00 +0000",
+          "duration": "01:02:05",
+          "audioUrl": "https://traffic.libsyn.com/secure/insidewinemaking/Inside_Winemaking_224_Fermentation_Step_by_Step.mp3?dest-id=208658"
+        }
+      ],
+      "beverageType": "wine"
+    },
+    {
+      "name": "This Is TASTE",
+      "author": "Matt Rodbard & Aliza Abarbanel",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1a/05/40/1a054040-51f2-d25e-efdf-2eda94f199b6/mza_8251957807264480647.jpeg/600x600bb.jpg",
+      "description": "",
+      "categories": [
+        "Tasting & Sommelier"
+      ],
+      "regions": [],
+      "episodes": [
+        {
+          "title": "891: Pim Techamuanvivit Never Cooked Thai Food for Beginners",
+          "pubDate": "Wed, 30 Dec 2026 08:00:00 GMT",
+          "duration": "31:01",
+          "audioUrl": "https://sphinx.acast.com/p/open/s/6ace5fa439599f7c5608c536/e/6b32f181112fc83e7f9475d2/media.mp3"
+        },
+        {
+          "title": "890: Performative Matcha, Food Culture, and Far Beyond with Middlebrow’s Brian Park",
+          "pubDate": "Mon, 28 Dec 2026 08:00:00 GMT",
+          "duration": "1:10:24",
+          "audioUrl": "https://sphinx.acast.com/p/open/s/6ace5fa439599f7c5608c536/e/6b3194b25079f14a4f0301b5/media.mp3"
+        },
+        {
+          "title": "889: The Original Rhône Ranger Randall Grahm Is Planting Grapes He May Never Taste",
+          "pubDate": "Fri, 25 Dec 2026 08:00:00 GMT",
+          "duration": "30:23",
+          "audioUrl": "https://sphinx.acast.com/p/open/s/6ace5fa439599f7c5608c536/e/6b2bfcef8a8d60a8b9b69e84/media.mp3"
+        },
+        {
+          "title": "888: Pan Pizza, Slab Cake, and Five Years All In at Quarter Sheets with Aaron Lindell and Hannah Ziskin",
+          "pubDate": "Wed, 23 Dec 2026 08:00:00 GMT",
+          "duration": "1:22:38",
+          "audioUrl": "https://sphinx.acast.com/p/open/s/6ace5fa439599f7c5608c536/e/6b2994e7b4c7c97201436514/media.mp3"
+        },
+        {
+          "title": "887: The Year in Restaurants with New York Magazine's Matthew Schneier & Esquire's Joshua David Stein",
+          "pubDate": "Mon, 21 Dec 2026 08:00:00 GMT",
+          "duration": "1:22:49",
+          "audioUrl": "https://sphinx.acast.com/p/open/s/6ace5fa439599f7c5608c536/e/6b284abb4dfb12bd95acdf18/media.mp3"
+        }
+      ],
+      "beverageType": "wine"
+    },
+    {
+      "name": "Cheap Wine Finder: Affordable Wine Reviews",
+      "author": "CheapWineFinder",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/64/14/fb/6414fbbc-39ba-94ed-05d1-df59e1bc11c4/mza_4064678497655779375.jpg/600x600bb.jpg",
+      "description": "",
+      "categories": [
+        "Tasting & Sommelier"
+      ],
+      "regions": [],
+      "episodes": [
+        {
+          "title": "Costco's $20 NYE Gift-Reputation Stags Leap Cabernet Sauvignon 2023",
+          "pubDate": "Tue, 29 Dec 2026 22:00:00 -0600",
+          "duration": "414",
+          "audioUrl": "https://www.buzzsprout.com/1762049/episodes/20341298-costco-s-20-nye-gift-reputation-stags-leap-cabernet-sauvignon-2023.mp3"
+        },
+        {
+          "title": "TJ's Quality French Bubbly-Cave De Turckheim Crémant d'Alsace Brut",
+          "pubDate": "Mon, 21 Dec 2026 23:00:00 -0600",
+          "duration": "382",
+          "audioUrl": "https://www.buzzsprout.com/1762049/episodes/20311207-tj-s-quality-french-bubbly-cave-de-turckheim-cremant-d-alsace-brut.mp3"
+        },
+        {
+          "title": "Costco Discount Sonoma Coast-Coppola Director's Cut Sonoma Coast Pinot Noir 2023",
+          "pubDate": "Fri, 18 Dec 2026 23:00:00 -0600",
+          "duration": "358",
+          "audioUrl": "https://www.buzzsprout.com/1762049/episodes/20298673-costco-discount-sonoma-coast-coppola-director-s-cut-sonoma-coast-pinot-noir-2023.mp3"
+        },
+        {
+          "title": "$14 Costco- Bang 4 The Buck-Les Carriéres de Mézy Crémant de Loire Brut",
+          "pubDate": "Tue, 15 Dec 2026 22:00:00 -0600",
+          "duration": "360",
+          "audioUrl": "https://www.buzzsprout.com/1762049/episodes/20282249-14-costco-bang-4-the-buck-les-carrieres-de-mezy-cremant-de-loire-brut.mp3"
+        },
+        {
+          "title": "$10 Costco French Bubbly-Comte de Minot Crémant de Bourgogne Brut",
+          "pubDate": "Fri, 11 Dec 2026 23:00:00 -0600",
+          "duration": "394",
+          "audioUrl": "https://www.buzzsprout.com/1762049/episodes/20262410-10-costco-french-bubbly-comte-de-minot-cremant-de-bourgogne-brut.mp3"
+        }
+      ],
+      "beverageType": "wine"
+    },
+    {
+      "name": "Got Somme : Master Sommelier's Wine Podcast",
+      "author": "SESSION in PROGRESS",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/a9/3c/a8/a93ca8c3-b3be-db0a-43cc-82bbcfe568f5/mza_933604840742218364.jpg/600x600bb.jpg",
+      "description": "",
+      "categories": [
+        "Tasting & Sommelier"
+      ],
+      "regions": [],
+      "episodes": [
+        {
+          "title": "Why This Champagne Has Only Been Released 45 Times in 120 Years | Champagne Salon",
+          "pubDate": "Wed, 30 Dec 2026 01:00:41 GMT",
+          "duration": "00:40:53",
+          "audioUrl": "https://anchor.fm/s/10e234218/podcast/play/132576121/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2F440993326-44100-2-8bf22a92615cc8.mp3"
+        },
+        {
+          "title": "$40 vs $1,300 Wine! Our Wines of the Year 2026",
+          "pubDate": "Wed, 16 Dec 2026 18:22:00 GMT",
+          "duration": "00:18:10",
+          "audioUrl": "https://anchor.fm/s/10e234218/podcast/play/131264816/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-12%2F439220905-44100-2-e7d3706e3b6d18.mp3"
+        },
+        {
+          "title": "You're Serving Wine at the Wrong Temperature",
+          "pubDate": "Thu, 03 Dec 2026 00:00:00 GMT",
+          "duration": "00:17:25",
+          "audioUrl": "https://anchor.fm/s/10e234218/podcast/play/130543896/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-2%2F438223417-44100-2-f94bf78bf0323.mp3"
+        },
+        {
+          "title": "Can Cheap Wine Actually Get Better With Age?",
+          "pubDate": "Wed, 18 Nov 2026 23:05:00 GMT",
+          "duration": "00:20:25",
+          "audioUrl": "https://anchor.fm/s/10e234218/podcast/play/129711490/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-18%2F437090287-44100-2-7c2dcb4726dee.mp3"
+        },
+        {
+          "title": "We Hid One Champagne Among 4 Sparkling Wines",
+          "pubDate": "Wed, 04 Nov 2026 23:30:00 GMT",
+          "duration": "00:14:15",
+          "audioUrl": "https://anchor.fm/s/10e234218/podcast/play/128734572/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-4%2F435821419-44100-2-32316e2095cc2.mp3"
+        }
+      ],
+      "beverageType": "wine"
+    },
+    {
+      "name": "Wine Talks with Paul K.",
+      "author": "Paul K from the Original Wine of the Month Club",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6c/90/b2/6c90b2be-8ea8-e571-c312-f41b7b6cd814/mza_13710216151165359462.jpg/600x600bb.jpg",
+      "description": "",
+      "categories": [
+        "Wine Collecting & Investment"
+      ],
+      "regions": [],
+      "episodes": [
+        {
+          "title": "Discover why an aerospace engineer traded rockets for Thomas Keller's kitchen—and why he puts wine first at every dinner. Chef Claud Beltran.",
+          "pubDate": "Wed, 30 Dec 2026 00:47:00 +0000",
+          "duration": "56:03",
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/winetalks/WT_BELTRAN_VIDEO_MJ_578.mp4?dest-id=1238996"
+        },
+        {
+          "title": "77 Episodes, One Wild Year in Wine: Mobsters, Royalty & The Idea I Called \"Dumb\"",
+          "pubDate": "Wed, 23 Dec 2026 22:26:00 +0000",
+          "duration": "23:00",
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/winetalks/WT_OOS_Video_MJ.mp4?dest-id=1238996"
+        },
+        {
+          "title": "Discover how a father who smuggled grapevines home as Christmas wreaths sparked California's Rhône revolution, and how his son is carrying it forward. Jared Alban.",
+          "pubDate": "Tue, 08 Dec 2026 22:15:00 +0000",
+          "duration": "53:19",
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/winetalks/WT_Alban_Video_MJ-001.mp4?dest-id=1238996"
+        },
+        {
+          "title": "Discover how an ex-Michelin sommelier turned his London startup into a global Burgundy powerhouse. Lukasz Kolodziejczyk.",
+          "pubDate": "Fri, 04 Dec 2026 19:34:00 +0000",
+          "duration": "57:47",
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/winetalks/WT_Lukasz_Video_MJ-002.mp4?dest-id=1238996"
+        },
+        {
+          "title": "Soil, Soul, and Surprises: Go Behind the Scenes of Pomerol's L'Évangile with Juliette Couderc",
+          "pubDate": "Tue, 01 Dec 2026 23:04:00 +0000",
+          "duration": "51:57",
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/winetalks/WT_Levangile_Video-003.mp4?dest-id=1238996"
+        }
+      ],
+      "beverageType": "wine"
+    },
+    {
+      "name": "Australian Wine Magazine: The Podcast on Wine Reviews, Wineries & Wine Tourism in Australia",
+      "author": "Australian Wine Magazine",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/60/f3/1a/60f31aca-43b6-bb66-414b-5bdff7e696fc/mza_7558155210248850857.jpg/600x600bb.jpg",
+      "description": "",
+      "categories": [
+        "Wines by Region"
+      ],
+      "regions": [
+        "Australia"
+      ],
+      "episodes": [
+        {
+          "title": "McLaren Vale Grenache Wine: Why Blewitt Springs Old Vines Matter",
+          "pubDate": "Tue, 29 Dec 2026 18:00:30 -0500",
+          "duration": "360",
+          "audioUrl": "https://www.buzzsprout.com/2638246/episodes/20340337-mclaren-vale-grenache-wine-why-blewitt-springs-old-vines-matter.mp3"
+        },
+        {
+          "title": "Clonakilla Shiraz Viognier: How Canberra Changed Aussie Shiraz",
+          "pubDate": "Sun, 27 Dec 2026 22:20:05 -0500",
+          "duration": "292",
+          "audioUrl": "https://www.buzzsprout.com/2638246/episodes/20331128-clonakilla-shiraz-viognier-how-canberra-changed-aussie-shiraz.mp3"
+        },
+        {
+          "title": "Hunter Valley Semillon: Why Australia's Lightest White Ages",
+          "pubDate": "Fri, 25 Dec 2026 02:40:21 -0500",
+          "duration": "306",
+          "audioUrl": "https://www.buzzsprout.com/2638246/episodes/20323124-hunter-valley-semillon-why-australia-s-lightest-white-ages.mp3"
+        },
+        {
+          "title": "Rutherglen Muscat Explained: Rutherglen, Classic, Grand and Rare",
+          "pubDate": "Tue, 22 Dec 2026 18:19:17 -0500",
+          "duration": "372",
+          "audioUrl": "https://www.buzzsprout.com/2638246/episodes/20315359-rutherglen-muscat-explained-rutherglen-classic-grand-and-rare.mp3"
+        },
+        {
+          "title": "Tasmanian Sparkling Wine: House of Arras, Jansz and the 2026 Vintage",
+          "pubDate": "Sun, 20 Dec 2026 18:01:38 -0500",
+          "duration": "331",
+          "audioUrl": "https://www.buzzsprout.com/2638246/episodes/20303780-tasmanian-sparkling-wine-house-of-arras-jansz-and-the-2026-vintage.mp3"
+        }
+      ],
+      "beverageType": "wine"
+    },
+    {
+      "name": "La viticulture en questions · RCF Cœur de Champagne",
+      "author": "RCF Cœur de Champagne",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/62/04/f5/6204f533-4b69-2e1f-c06e-3c724e1c849c/mza_5734009099080031742.png/600x600bb.jpg",
+      "description": "",
+      "categories": [
+        "Winemaking & Viticulture"
+      ],
+      "regions": [
+        "France"
+      ],
+      "episodes": [
+        {
+          "title": "Assemblé générale de l'AVC... Les grandes préoccupations de la Champagne",
+          "pubDate": "Wed, 30 Dec 2026 00:00:00 +0100",
+          "duration": "862",
+          "audioUrl": "https://audio.audiomeans.fr/guid/RglDtmNoeo/7a51bf99-8d4e-486c-b1b9-f8d4cebc9ddf/a0bd6f19685dd877f493231453e7e6bc29c5fe973ee5efbdda86e556fdbecd1a.mp3"
+        },
+        {
+          "title": "Quelles oppotunités d'achat de champagne de qualité en cette fin d'année ?",
+          "pubDate": "Wed, 23 Dec 2026 00:00:00 +0100",
+          "duration": "812",
+          "audioUrl": "https://audio.audiomeans.fr/guid/RglDtmNoeo/7a51bf99-8d4e-486c-b1b9-f8d4cebc9ddf/f9e89b0c91cedbc0d4070bc1d96fdd51453e21ce2c1b5586c860a302d828b9da.mp3"
+        },
+        {
+          "title": "Où en est-on de la révison de l'aire de l'AOP champagneaprès 20 ans d'études ?",
+          "pubDate": "Wed, 18 Nov 2026 00:00:00 +0100",
+          "duration": "819",
+          "audioUrl": "https://audio.audiomeans.fr/guid/RglDtmNoeo/7a51bf99-8d4e-486c-b1b9-f8d4cebc9ddf/8ec4a1396fad54ce3f3a4771cb776e437fd7113bb0695e07af6ba8825a342915.mp3"
+        },
+        {
+          "title": "Pourquoi malgré les difficultés actuelles le prix des vignes ne baisse pas ?",
+          "pubDate": "Wed, 11 Nov 2026 00:00:00 +0100",
+          "duration": "761",
+          "audioUrl": "https://audio.audiomeans.fr/guid/RglDtmNoeo/7a51bf99-8d4e-486c-b1b9-f8d4cebc9ddf/dbac6acb6542f574e09356d8c3c0b71506fd2ff5e21f156bfa10120c8540745e.mp3"
+        },
+        {
+          "title": "Où développer les ventes de champagne à l'export ?",
+          "pubDate": "Wed, 04 Nov 2026 00:00:00 +0100",
+          "duration": "876",
+          "audioUrl": "https://audio.audiomeans.fr/guid/RglDtmNoeo/7a51bf99-8d4e-486c-b1b9-f8d4cebc9ddf/4f1ad749e41758a21f17cd1e8a9a42161b2b6021a571d30e38a5b0219ce35094.mp3"
+        }
+      ],
+      "beverageType": "wine"
+    },
+    {
+      "name": "USA Soccercast",
+      "author": "Donald Wine II",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8a/88/16/8a8816b1-0144-6359-5f1e-1ce8e9dee6a5/mza_4864491420406029050.jpg/600x600bb.jpg",
+      "description": "",
+      "categories": [
+        "Wines by Region"
+      ],
+      "regions": [],
+      "episodes": [
+        {
+          "title": "#208 - What can Roberto Martinez do for the USMNT?",
+          "pubDate": "Tue, 29 Dec 2026 22:12:21 +0000",
+          "duration": "1277",
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77302586/usas_208.mp3"
+        },
+        {
+          "title": "#207 - Women’s World Cup Draw reactions!",
+          "pubDate": "Sat, 12 Dec 2026 16:28:20 +0000",
+          "duration": "1381",
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77010558/usas_207.mp3"
+        },
+        {
+          "title": "#206 - USWNT mentality woes, USL in trouble",
+          "pubDate": "Fri, 04 Dec 2026 16:45:06 +0000",
+          "duration": "2083",
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76857824/usas_206.mp3"
+        },
+        {
+          "title": "#205 - Concacaf W Championship Begins",
+          "pubDate": "Fri, 27 Nov 2026 00:00:00 +0000",
+          "duration": "1058",
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76666501/rrtet2079964341.mp3"
+        },
+        {
+          "title": "#204 - Coaching candidates and Copa América",
+          "pubDate": "Wed, 25 Nov 2026 23:04:00 +0000",
+          "duration": "1376",
+          "audioUrl": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76666504/rrtet2460642063.mp3"
+        }
+      ],
+      "beverageType": "wine"
+    },
+    {
+      "name": "Who Wants to Be a Winemaker? The B-Side",
+      "author": "Helena Variara Lomazzi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/97/cc/b7/97ccb7be-3d9d-d296-7708-50829ab06224/mza_7713602474917319822.jpg/600x600bb.jpg",
+      "description": "",
+      "categories": [
+        "Winemaking & Viticulture"
+      ],
+      "regions": [],
+      "episodes": [
+        {
+          "title": "Biodynamic, Simplified",
+          "pubDate": "Tue, 29 Dec 2026 13:00:02 +0000",
+          "duration": "289",
+          "audioUrl": "https://api.spreaker.com/download/episode/76624359/ep_5_biodynamic_simplified.mp3"
+        },
+        {
+          "title": "Take the Risk",
+          "pubDate": "Tue, 22 Dec 2026 13:00:02 +0000",
+          "duration": "320",
+          "audioUrl": "https://api.spreaker.com/download/episode/76624180/ep_4_take_the_risk.mp3"
+        },
+        {
+          "title": "No Enologist",
+          "pubDate": "Tue, 15 Dec 2026 13:00:02 +0000",
+          "duration": "215",
+          "audioUrl": "https://api.spreaker.com/download/episode/76624095/ep_3_no_enologist.mp3"
+        },
+        {
+          "title": "Wine Is Not a Drink",
+          "pubDate": "Tue, 08 Dec 2026 13:00:02 +0000",
+          "duration": "272",
+          "audioUrl": "https://api.spreaker.com/download/episode/76623986/ep_2_wine_is_not_a_drink.mp3"
+        },
+        {
+          "title": "All Is Chemical",
+          "pubDate": "Tue, 01 Dec 2026 13:00:02 +0000",
+          "duration": "269",
+          "audioUrl": "https://api.spreaker.com/download/episode/76623688/ep_1_all_is_chemical.mp3"
+        }
+      ],
+      "beverageType": "wine"
+    },
+    {
+      "name": "Main Street Magic - A Walt Disney World Podcast",
+      "author": "Main Street Magic Podcast",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/73/d9/1f/73d91fae-6711-9eb3-83da-d4e43480cf03/mza_6717845181198977999.jpg/600x600bb.jpg",
+      "description": "",
+      "categories": [
+        "Tasting & Sommelier"
+      ],
+      "regions": [],
+      "episodes": [
+        {
+          "title": "930: Resort Wars Showdown Final: Polynesian vs. Coronado Springs",
+          "pubDate": "Tue, 29 Dec 2026 08:00:00 +0000",
+          "duration": "00:34:04",
+          "audioUrl": "https://cdn.simplecast.com/media/audio/transcoded/ec014cbb-6447-4ec4-b5be-9d7dc21982db/2e571026-e43d-42d3-a303-28fe3d959c9d/episodes/audio/group/9f85a095-0f40-45fa-ad1b-927951748855/group-item/3f737e2c-0d8e-46a7-ad48-e9600f32cde8/128_default_tc.mp3?aid=rss_feed&feed=ZY83mmKf"
+        },
+        {
+          "title": "929: A Very Merry Main Street Magic Christmas",
+          "pubDate": "Tue, 22 Dec 2026 08:00:00 +0000",
+          "duration": "00:54:41",
+          "audioUrl": "https://cdn.simplecast.com/media/audio/transcoded/ec014cbb-6447-4ec4-b5be-9d7dc21982db/2e571026-e43d-42d3-a303-28fe3d959c9d/episodes/audio/group/0fa94c10-33de-4005-81e4-4e92ddedf7ca/group-item/fabb9bb0-114a-4fd7-b2f6-a9fd2c6bf426/128_default_tc.mp3?aid=rss_feed&feed=ZY83mmKf"
+        },
+        {
+          "title": "928: Cosmic Christmas, Holiday Bites & Candlelight with Neil Patrick Harris",
+          "pubDate": "Tue, 15 Dec 2026 13:26:50 +0000",
+          "duration": "01:07:57",
+          "audioUrl": "https://cdn.simplecast.com/media/audio/transcoded/ec014cbb-6447-4ec4-b5be-9d7dc21982db/2e571026-e43d-42d3-a303-28fe3d959c9d/episodes/audio/group/064724cf-a6e1-479c-b1b4-a612a935815f/group-item/39346a10-bae9-4dd3-9f30-9011a67f0ddd/128_default_tc.mp3?aid=rss_feed&feed=ZY83mmKf"
+        },
+        {
+          "title": "927: Morimoto Asia Live Review: Is It Worth the Splurge?",
+          "pubDate": "Fri, 11 Dec 2026 08:00:00 +0000",
+          "duration": "00:33:57",
+          "audioUrl": "https://cdn.simplecast.com/media/audio/transcoded/ec014cbb-6447-4ec4-b5be-9d7dc21982db/2e571026-e43d-42d3-a303-28fe3d959c9d/episodes/audio/group/91f0333c-0a7a-4010-8276-c97bdaf89634/group-item/f509cad5-0201-4c16-a2ce-97b0425dc06d/128_default_tc.mp3?aid=rss_feed&feed=ZY83mmKf"
+        },
+        {
+          "title": "926: Resort Wars Showdown Semifinals: Polynesian vs. Beach Club (The Battle of Disney Deluxe Resort Icons)",
+          "pubDate": "Tue, 8 Dec 2026 08:00:00 +0000",
+          "duration": "00:36:34",
+          "audioUrl": "https://cdn.simplecast.com/media/audio/transcoded/ec014cbb-6447-4ec4-b5be-9d7dc21982db/2e571026-e43d-42d3-a303-28fe3d959c9d/episodes/audio/group/ecd4ec38-d009-4edf-af94-0ec7fb5295bc/group-item/43bc2cb3-946b-4875-b061-f9f0ee63e512/128_default_tc.mp3?aid=rss_feed&feed=ZY83mmKf"
+        }
+      ],
+      "beverageType": "wine"
+    },
+    {
+      "name": "Terroir & Adiletten - Der Weinpodcast",
+      "author": "Willi Schlögl, Curly & pleasure*",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/6e/06/0b/6e060bae-2de7-a4e3-944e-3c17c8582a87/mza_8336933044520172988.jpg/600x600bb.jpg",
+      "description": "",
+      "categories": [
+        "Winemaking & Viticulture"
+      ],
+      "regions": [],
+      "episodes": [
+        {
+          "title": "230: Burgenland auf dem Prüfstand - mit Herbert Oschep und Johannes Schmuckenschlager",
+          "pubDate": "Sun, 27 Dec 2026 23:00:00 +0000",
+          "duration": "9165",
+          "audioUrl": "https://audio.podigee-cdn.net/2690290-m-c5332aac10350a6c52ece3f41f514944.mp3?source=feed"
+        },
+        {
+          "title": "8: DIE WEIN-WG: Süßer die Gläser nie klingen - mit Michael Stiel",
+          "pubDate": "Wed, 16 Dec 2026 23:00:00 +0000",
+          "duration": "8103",
+          "audioUrl": "https://audio.podigee-cdn.net/2681763-m-1f8cd705121833ada06d5a3d39651162.mp3?source=feed"
+        },
+        {
+          "title": "229: O du heiliges Blaufränkischland - mit Francesca Gesellmann und Pirmin Winklhofer",
+          "pubDate": "Wed, 09 Dec 2026 23:00:00 +0000",
+          "duration": "7476",
+          "audioUrl": "https://audio.podigee-cdn.net/2673262-m-81b00ae4fb21e642a650824afe07a98a.mp3?source=feed"
+        },
+        {
+          "title": "3: ungefiltert: Rosige Zeiten - mit Magdalena Wetschka",
+          "pubDate": "Wed, 02 Dec 2026 23:00:00 +0000",
+          "duration": "4106",
+          "audioUrl": "https://audio.podigee-cdn.net/2666680-m-b3fd27c990afa17ab39acea7e053549b.mp3?source=feed"
+        },
+        {
+          "title": "228: Die Käpt’n Wohlmuths - mit Gerhard und Marion Wohlmuth",
+          "pubDate": "Wed, 25 Nov 2026 23:00:00 +0000",
+          "duration": "7323",
+          "audioUrl": "https://audio.podigee-cdn.net/2660259-m-57ab2797f16f6a67de34c09818131f7a.mp3?source=feed"
+        }
+      ],
+      "beverageType": "wine"
+    },
     {
       "name": "The Wine Pair Podcast",
       "author": "The Wine Pair",
@@ -41,49 +518,6 @@
           "pubDate": "Sun, 29 Nov 2026 02:00:00 -0800",
           "duration": "3039",
           "audioUrl": "https://www.buzzsprout.com/1880401/episodes/20189826-cotes-du-rhone-france-s-tuesday-night-red.mp3"
-        }
-      ],
-      "beverageType": "wine"
-    },
-    {
-      "name": "Haskell's",
-      "author": "Audacy",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a6/71/9d/a6719de1-f6be-28e0-2a63-037082791987/mza_10412111127324829394.jpg/600x600bb.jpg",
-      "description": "",
-      "categories": [
-        "Grape Varieties"
-      ],
-      "regions": [],
-      "episodes": [
-        {
-          "title": "Poppin' bottles for the New Year",
-          "pubDate": "Sat, 26 Dec 2026 14:22:48 +0000",
-          "duration": "909",
-          "audioUrl": "https://serve.castfire.com/audio/9277476/9277476_2026-12-26-143216.128.mp3?rssID=3688"
-        },
-        {
-          "title": "Santa Sleigh 6 for 60",
-          "pubDate": "Sat, 19 Dec 2026 16:13:29 +0000",
-          "duration": "849",
-          "audioUrl": "https://serve.castfire.com/audio/9237550/9237550_2026-12-19-162950.128.mp3?rssID=3688"
-        },
-        {
-          "title": "Give the gift they won’t return!",
-          "pubDate": "Sat, 12 Dec 2026 16:23:33 +0000",
-          "duration": "945",
-          "audioUrl": "https://serve.castfire.com/audio/9192365/9192365_2026-12-12-163105.128.mp3?rssID=3688"
-        },
-        {
-          "title": "Hunting Wines",
-          "pubDate": "Sat, 05 Dec 2026 14:51:25 +0000",
-          "duration": "907",
-          "audioUrl": "https://serve.castfire.com/audio/9146381/9146381_2026-12-05-154821.128.mp3?rssID=3688"
-        },
-        {
-          "title": "Thanksgiving Leftover Pairings",
-          "pubDate": "Sat, 28 Nov 2026 14:29:21 +0000",
-          "duration": "925",
-          "audioUrl": "https://serve.castfire.com/audio/9100369/9100369_2026-11-28-145009.128.mp3?rssID=3688"
         }
       ],
       "beverageType": "wine"
@@ -132,94 +566,6 @@
       "beverageType": "wine"
     },
     {
-      "name": "This Is TASTE",
-      "author": "Matt Rodbard & Aliza Abarbanel",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1a/05/40/1a054040-51f2-d25e-efdf-2eda94f199b6/mza_8251957807264480647.jpeg/600x600bb.jpg",
-      "description": "",
-      "categories": [
-        "Tasting & Sommelier"
-      ],
-      "regions": [],
-      "episodes": [
-        {
-          "title": "889: The Original Rhône Ranger Randall Grahm Is Planting Grapes He May Never Taste",
-          "pubDate": "Fri, 25 Dec 2026 08:00:00 GMT",
-          "duration": "30:23",
-          "audioUrl": "https://sphinx.acast.com/p/open/s/6ace5fa439599f7c5608c536/e/6b2bfcef8a8d60a8b9b69e84/media.mp3"
-        },
-        {
-          "title": "888: Pan Pizza, Slab Cake, and Five Years All In at Quarter Sheets with Aaron Lindell and Hannah Ziskin",
-          "pubDate": "Wed, 23 Dec 2026 08:00:00 GMT",
-          "duration": "1:22:38",
-          "audioUrl": "https://sphinx.acast.com/p/open/s/6ace5fa439599f7c5608c536/e/6b2994e7b4c7c97201436514/media.mp3"
-        },
-        {
-          "title": "887: The Year in Restaurants with New York Magazine's Matthew Schneier & Esquire's Joshua David Stein",
-          "pubDate": "Mon, 21 Dec 2026 08:00:00 GMT",
-          "duration": "1:22:49",
-          "audioUrl": "https://sphinx.acast.com/p/open/s/6ace5fa439599f7c5608c536/e/6b284abb4dfb12bd95acdf18/media.mp3"
-        },
-        {
-          "title": "886: Is the Culinary Institute of America Actually Worth It?",
-          "pubDate": "Sat, 19 Dec 2026 08:00:00 GMT",
-          "duration": "1:23:44",
-          "audioUrl": "https://sphinx.acast.com/p/open/s/6ace5fa439599f7c5608c536/e/6b25aef8854d3b9f3493e255/media.mp3"
-        },
-        {
-          "title": "885: Corre Larkin Took Over Substack and TikTok With Leeks and Potatoes",
-          "pubDate": "Fri, 18 Dec 2026 08:00:00 GMT",
-          "duration": "47:16",
-          "audioUrl": "https://sphinx.acast.com/p/open/s/6ace5fa439599f7c5608c536/e/6b22cd304164413c503ee9ff/media.mp3"
-        }
-      ],
-      "beverageType": "wine"
-    },
-    {
-      "name": "Australian Wine Magazine: Reviews, Regions & Wineries",
-      "author": "Australian Wine Magazine",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/60/f3/1a/60f31aca-43b6-bb66-414b-5bdff7e696fc/mza_7558155210248850857.jpg/600x600bb.jpg",
-      "description": "",
-      "categories": [
-        "Wines by Region"
-      ],
-      "regions": [
-        "Australia"
-      ],
-      "episodes": [
-        {
-          "title": "Hunter Valley Semillon: Why Australia's Lightest White Ages",
-          "pubDate": "Fri, 25 Dec 2026 02:40:21 -0500",
-          "duration": "306",
-          "audioUrl": "https://www.buzzsprout.com/2638246/episodes/20323124-hunter-valley-semillon-why-australia-s-lightest-white-ages.mp3"
-        },
-        {
-          "title": "Rutherglen Muscat Explained: Rutherglen, Classic, Grand and Rare",
-          "pubDate": "Tue, 22 Dec 2026 18:19:17 -0500",
-          "duration": "372",
-          "audioUrl": "https://www.buzzsprout.com/2638246/episodes/20315359-rutherglen-muscat-explained-rutherglen-classic-grand-and-rare.mp3"
-        },
-        {
-          "title": "Tasmanian Sparkling Wine: House of Arras, Jansz and the 2026 Vintage",
-          "pubDate": "Sun, 20 Dec 2026 18:01:38 -0500",
-          "duration": "331",
-          "audioUrl": "https://www.buzzsprout.com/2638246/episodes/20303780-tasmanian-sparkling-wine-house-of-arras-jansz-and-the-2026-vintage.mp3"
-        },
-        {
-          "title": "Wine Show Medals Explained: What a Gold Medal Really Means",
-          "pubDate": "Thu, 17 Dec 2026 19:26:29 -0500",
-          "duration": "343",
-          "audioUrl": "https://www.buzzsprout.com/2638246/episodes/20292341-wine-show-medals-explained-what-a-gold-medal-really-means.mp3"
-        },
-        {
-          "title": "Low and No Alcohol Wine in Australia: Why Mid-Strength Matters",
-          "pubDate": "Thu, 17 Dec 2026 19:26:28 -0500",
-          "duration": "311",
-          "audioUrl": "https://www.buzzsprout.com/2638246/episodes/20292340-low-and-no-alcohol-wine-in-australia-why-mid-strength-matters.mp3"
-        }
-      ],
-      "beverageType": "wine"
-    },
-    {
       "name": "River Cruising, Regional Wines & Immersive Excursions with AmaWaterways",
       "author": "Stacy Wren",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/34/a3/81/34a38128-b280-9fbc-7a36-2402aa9b2692/mza_7231107011875253896.png/600x600bb.jpg",
@@ -240,94 +586,6 @@
           "pubDate": "Thu, 26 Nov 2026 01:42:22 GMT",
           "duration": "00:40:42",
           "audioUrl": "https://api.riverside.com/hosting-analytics/media/d5218f6b72be8fae9a11ca868cbc76687893a9e2f9ef5a441f2c200b75f4d189/eyJlcGlzb2RlSWQiOiJlOTI1ZWU5OC1lNWNlLTRmYjYtYmZjYS1hNzkxNDZhNDg4MmYiLCJwb2RjYXN0SWQiOiI0ZDU4ZjEwOC00ZDIyLTQ4MTUtODAyNS1hMDIzNDAwNjE4M2YiLCJhY2NvdW50SWQiOiI2YWZiOGRkYjE3MjlmZTY4YTRkYzNkZTUiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmIwNzg3ZTlhOWM0ZDU4MjNlNjBkZjBhL3N0YWN5LXdyZW5zLXN0dWRpby0yMDI2LTExLTI2X18xLTE0LTE4Lm1wMyJ9.mp3"
-        }
-      ],
-      "beverageType": "wine"
-    },
-    {
-      "name": "Wine Talks with Paul K.",
-      "author": "Paul K from the Original Wine of the Month Club",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6c/90/b2/6c90b2be-8ea8-e571-c312-f41b7b6cd814/mza_13710216151165359462.jpg/600x600bb.jpg",
-      "description": "",
-      "categories": [
-        "Wine Collecting & Investment"
-      ],
-      "regions": [],
-      "episodes": [
-        {
-          "title": "77 Episodes, One Wild Year in Wine: Mobsters, Royalty & The Idea I Called \"Dumb\"",
-          "pubDate": "Wed, 23 Dec 2026 22:26:00 +0000",
-          "duration": "23:00",
-          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/winetalks/WT_OOS_Video_MJ.mp4?dest-id=1238996"
-        },
-        {
-          "title": "Discover how a father who smuggled grapevines home as Christmas wreaths sparked California's Rhône revolution, and how his son is carrying it forward. Jared Alban.",
-          "pubDate": "Tue, 08 Dec 2026 22:15:00 +0000",
-          "duration": "53:19",
-          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/winetalks/WT_Alban_Video_MJ-001.mp4?dest-id=1238996"
-        },
-        {
-          "title": "Discover how an ex-Michelin sommelier turned his London startup into a global Burgundy powerhouse. Lukasz Kolodziejczyk.",
-          "pubDate": "Fri, 04 Dec 2026 19:34:00 +0000",
-          "duration": "57:47",
-          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/winetalks/WT_Lukasz_Video_MJ-002.mp4?dest-id=1238996"
-        },
-        {
-          "title": "Soil, Soul, and Surprises: Go Behind the Scenes of Pomerol's L'Évangile with Juliette Couderc",
-          "pubDate": "Tue, 01 Dec 2026 23:04:00 +0000",
-          "duration": "51:57",
-          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/winetalks/WT_Levangile_Video-003.mp4?dest-id=1238996"
-        },
-        {
-          "title": "Secret Basketball Societies and Bordeaux Millionaires: Wine's Most Unexpected Tale with Chad Ludington.",
-          "pubDate": "Tue, 24 Nov 2026 23:00:00 +0000",
-          "duration": "01:11:26",
-          "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/winetalks/WT_Ludington_Video_MJ-002.mp4?dest-id=1238996"
-        }
-      ],
-      "beverageType": "wine"
-    },
-    {
-      "name": "La viticulture en questions · RCF Cœur de Champagne",
-      "author": "RCF Cœur de Champagne",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/62/04/f5/6204f533-4b69-2e1f-c06e-3c724e1c849c/mza_5734009099080031742.png/600x600bb.jpg",
-      "description": "",
-      "categories": [
-        "Winemaking & Viticulture"
-      ],
-      "regions": [
-        "France"
-      ],
-      "episodes": [
-        {
-          "title": "Quelles oppotunités d'achat de champagne de qualité en cette fin d'année ?",
-          "pubDate": "Wed, 23 Dec 2026 00:00:00 +0100",
-          "duration": "812",
-          "audioUrl": "https://audio.audiomeans.fr/guid/RglDtmNoeo/7a51bf99-8d4e-486c-b1b9-f8d4cebc9ddf/f9e89b0c91cedbc0d4070bc1d96fdd51453e21ce2c1b5586c860a302d828b9da.mp3"
-        },
-        {
-          "title": "Où en est-on de la révison de l'aire de l'AOP champagneaprès 20 ans d'études ?",
-          "pubDate": "Wed, 18 Nov 2026 00:00:00 +0100",
-          "duration": "819",
-          "audioUrl": "https://audio.audiomeans.fr/guid/RglDtmNoeo/7a51bf99-8d4e-486c-b1b9-f8d4cebc9ddf/8ec4a1396fad54ce3f3a4771cb776e437fd7113bb0695e07af6ba8825a342915.mp3"
-        },
-        {
-          "title": "Pourquoi malgré les difficultés actuelles le prix des vignes ne baisse pas ?",
-          "pubDate": "Wed, 11 Nov 2026 00:00:00 +0100",
-          "duration": "761",
-          "audioUrl": "https://audio.audiomeans.fr/guid/RglDtmNoeo/7a51bf99-8d4e-486c-b1b9-f8d4cebc9ddf/dbac6acb6542f574e09356d8c3c0b71506fd2ff5e21f156bfa10120c8540745e.mp3"
-        },
-        {
-          "title": "Où développer les ventes de champagne à l'export ?",
-          "pubDate": "Wed, 04 Nov 2026 00:00:00 +0100",
-          "duration": "876",
-          "audioUrl": "https://audio.audiomeans.fr/guid/RglDtmNoeo/7a51bf99-8d4e-486c-b1b9-f8d4cebc9ddf/4f1ad749e41758a21f17cd1e8a9a42161b2b6021a571d30e38a5b0219ce35094.mp3"
-        },
-        {
-          "title": "Incidence sur les marchés du champagne d'un stock trop important",
-          "pubDate": "Wed, 28 Oct 2026 00:00:00 +0100",
-          "duration": "794",
-          "audioUrl": "https://audio.audiomeans.fr/guid/RglDtmNoeo/7a51bf99-8d4e-486c-b1b9-f8d4cebc9ddf/acffa77969fbfc5cb576c448378273923bc771d158890002336afa687c732a3f.mp3"
         }
       ],
       "beverageType": "wine"
@@ -419,49 +677,6 @@
       "beverageType": "wine"
     },
     {
-      "name": "Who Wants to Be a Winemaker? The B-Side",
-      "author": "Helena Variara Lomazzi",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/97/cc/b7/97ccb7be-3d9d-d296-7708-50829ab06224/mza_7713602474917319822.jpg/600x600bb.jpg",
-      "description": "",
-      "categories": [
-        "Winemaking & Viticulture"
-      ],
-      "regions": [],
-      "episodes": [
-        {
-          "title": "Take the Risk",
-          "pubDate": "Tue, 22 Dec 2026 13:00:02 +0000",
-          "duration": "320",
-          "audioUrl": "https://api.spreaker.com/download/episode/76624180/ep_4_take_the_risk.mp3"
-        },
-        {
-          "title": "No Enologist",
-          "pubDate": "Tue, 15 Dec 2026 13:00:02 +0000",
-          "duration": "215",
-          "audioUrl": "https://api.spreaker.com/download/episode/76624095/ep_3_no_enologist.mp3"
-        },
-        {
-          "title": "Wine Is Not a Drink",
-          "pubDate": "Tue, 08 Dec 2026 13:00:02 +0000",
-          "duration": "272",
-          "audioUrl": "https://api.spreaker.com/download/episode/76623986/ep_2_wine_is_not_a_drink.mp3"
-        },
-        {
-          "title": "All Is Chemical",
-          "pubDate": "Tue, 01 Dec 2026 13:00:02 +0000",
-          "duration": "269",
-          "audioUrl": "https://api.spreaker.com/download/episode/76623688/ep_1_all_is_chemical.mp3"
-        },
-        {
-          "title": "Presenting",
-          "pubDate": "Tue, 24 Nov 2026 13:00:02 +0000",
-          "duration": "246",
-          "audioUrl": "https://api.spreaker.com/download/episode/76404654/presenting.mp3"
-        }
-      ],
-      "beverageType": "wine"
-    },
-    {
       "name": "Uncorked: Wine, Business, and Life with Bill Green",
       "author": "Bill Green",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8a/79/1a/8a791a69-45be-b534-c4ed-7057b62a69a5/mza_11579011676285134882.jpg/600x600bb.jpg",
@@ -543,92 +758,6 @@
           "pubDate": "Tue, 27 Oct 2026 04:41:00 -0400",
           "duration": "1977",
           "audioUrl": "https://media.transistor.fm/864175a6/4284b923.mp3"
-        }
-      ],
-      "beverageType": "wine"
-    },
-    {
-      "name": "Main Street Magic - A Walt Disney World Podcast",
-      "author": "Main Street Magic Podcast",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/73/d9/1f/73d91fae-6711-9eb3-83da-d4e43480cf03/mza_6717845181198977999.jpg/600x600bb.jpg",
-      "description": "",
-      "categories": [
-        "Tasting & Sommelier"
-      ],
-      "regions": [],
-      "episodes": [
-        {
-          "title": "929: A Very Merry Main Street Magic Christmas",
-          "pubDate": "Tue, 22 Dec 2026 08:00:00 +0000",
-          "duration": "00:54:41",
-          "audioUrl": "https://cdn.simplecast.com/media/audio/transcoded/ec014cbb-6447-4ec4-b5be-9d7dc21982db/2e571026-e43d-42d3-a303-28fe3d959c9d/episodes/audio/group/0fa94c10-33de-4005-81e4-4e92ddedf7ca/group-item/fabb9bb0-114a-4fd7-b2f6-a9fd2c6bf426/128_default_tc.mp3?aid=rss_feed&feed=ZY83mmKf"
-        },
-        {
-          "title": "928: Cosmic Christmas, Holiday Bites & Candlelight with Neil Patrick Harris",
-          "pubDate": "Tue, 15 Dec 2026 13:26:50 +0000",
-          "duration": "01:07:57",
-          "audioUrl": "https://cdn.simplecast.com/media/audio/transcoded/ec014cbb-6447-4ec4-b5be-9d7dc21982db/2e571026-e43d-42d3-a303-28fe3d959c9d/episodes/audio/group/064724cf-a6e1-479c-b1b4-a612a935815f/group-item/39346a10-bae9-4dd3-9f30-9011a67f0ddd/128_default_tc.mp3?aid=rss_feed&feed=ZY83mmKf"
-        },
-        {
-          "title": "927: Morimoto Asia Live Review: Is It Worth the Splurge?",
-          "pubDate": "Fri, 11 Dec 2026 08:00:00 +0000",
-          "duration": "00:33:57",
-          "audioUrl": "https://cdn.simplecast.com/media/audio/transcoded/ec014cbb-6447-4ec4-b5be-9d7dc21982db/2e571026-e43d-42d3-a303-28fe3d959c9d/episodes/audio/group/91f0333c-0a7a-4010-8276-c97bdaf89634/group-item/f509cad5-0201-4c16-a2ce-97b0425dc06d/128_default_tc.mp3?aid=rss_feed&feed=ZY83mmKf"
-        },
-        {
-          "title": "926: Resort Wars Showdown Semifinals: Polynesian vs. Beach Club (The Battle of Disney Deluxe Resort Icons)",
-          "pubDate": "Tue, 8 Dec 2026 08:00:00 +0000",
-          "duration": "00:36:34",
-          "audioUrl": "https://cdn.simplecast.com/media/audio/transcoded/ec014cbb-6447-4ec4-b5be-9d7dc21982db/2e571026-e43d-42d3-a303-28fe3d959c9d/episodes/audio/group/ecd4ec38-d009-4edf-af94-0ec7fb5295bc/group-item/43bc2cb3-946b-4875-b061-f9f0ee63e512/128_default_tc.mp3?aid=rss_feed&feed=ZY83mmKf"
-        },
-        {
-          "title": "925: Glitz, Glamour, and Gingerbread: Our Jollywood Nights Review",
-          "pubDate": "Fri, 4 Dec 2026 08:00:00 +0000",
-          "duration": "01:05:59",
-          "audioUrl": "https://cdn.simplecast.com/media/audio/transcoded/ec014cbb-6447-4ec4-b5be-9d7dc21982db/2e571026-e43d-42d3-a303-28fe3d959c9d/episodes/audio/group/37dbe0a6-70af-4750-807c-4deda3a68f85/group-item/b56964d9-85c8-4dc5-846a-a70058a266fb/128_default_tc.mp3?aid=rss_feed&feed=ZY83mmKf"
-        }
-      ],
-      "beverageType": "wine"
-    },
-    {
-      "name": "Cheap Wine Finder: Affordable Wine Reviews",
-      "author": "CheapWineFinder",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/64/14/fb/6414fbbc-39ba-94ed-05d1-df59e1bc11c4/mza_4064678497655779375.jpg/600x600bb.jpg",
-      "description": "",
-      "categories": [
-        "Tasting & Sommelier"
-      ],
-      "regions": [],
-      "episodes": [
-        {
-          "title": "TJ's Quality French Bubbly-Cave De Turckheim Crémant d'Alsace Brut",
-          "pubDate": "Mon, 21 Dec 2026 23:00:00 -0600",
-          "duration": "382",
-          "audioUrl": "https://www.buzzsprout.com/1762049/episodes/20311207-tj-s-quality-french-bubbly-cave-de-turckheim-cremant-d-alsace-brut.mp3"
-        },
-        {
-          "title": "Costco Discount Sonoma Coast-Coppola Director's Cut Sonoma Coast Pinot Noir 2023",
-          "pubDate": "Fri, 18 Dec 2026 23:00:00 -0600",
-          "duration": "358",
-          "audioUrl": "https://www.buzzsprout.com/1762049/episodes/20298673-costco-discount-sonoma-coast-coppola-director-s-cut-sonoma-coast-pinot-noir-2023.mp3"
-        },
-        {
-          "title": "$14 Costco- Bang 4 The Buck-Les Carriéres de Mézy Crémant de Loire Brut",
-          "pubDate": "Tue, 15 Dec 2026 22:00:00 -0600",
-          "duration": "360",
-          "audioUrl": "https://www.buzzsprout.com/1762049/episodes/20282249-14-costco-bang-4-the-buck-les-carrieres-de-mezy-cremant-de-loire-brut.mp3"
-        },
-        {
-          "title": "$10 Costco French Bubbly-Comte de Minot Crémant de Bourgogne Brut",
-          "pubDate": "Fri, 11 Dec 2026 23:00:00 -0600",
-          "duration": "394",
-          "audioUrl": "https://www.buzzsprout.com/1762049/episodes/20262410-10-costco-french-bubbly-comte-de-minot-cremant-de-bourgogne-brut.mp3"
-        },
-        {
-          "title": "Party Wine Time-Aldi Rolling Mist California Cabernet Sauvignon NV",
-          "pubDate": "Tue, 08 Dec 2026 22:00:00 -0600",
-          "duration": "362",
-          "audioUrl": "https://www.buzzsprout.com/1762049/episodes/20246262-party-wine-time-aldi-rolling-mist-california-cabernet-sauvignon-nv.mp3"
         }
       ],
       "beverageType": "wine"
@@ -720,49 +849,6 @@
       "beverageType": "wine"
     },
     {
-      "name": "Wine Voices powered by Wine-Searcher",
-      "author": "Wine Voices",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/84/63/32/84633234-ff85-bf24-93f2-0f47d24efe6c/mza_3771757038653140423.jpg/600x600bb.jpg",
-      "description": "",
-      "categories": [
-        "Wine Collecting & Investment"
-      ],
-      "regions": [],
-      "episodes": [
-        {
-          "title": "From the Archive - Pichon Comtesse: The Art of Pauillac",
-          "pubDate": "Sat, 19 Dec 2026 11:00:00 GMT",
-          "duration": "00:51:36",
-          "audioUrl": "https://anchor.fm/s/1057c8250/podcast/play/131653926/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2Fdf4b67fd-3fe8-f535-7727-2f51feb1e8d8.mp3"
-        },
-        {
-          "title": "Stalin's Wine Cellar: A Million Dollar Bet & Wines Frozen in Time / Jane Anson The Wine Podcast E45",
-          "pubDate": "Sat, 05 Dec 2026 10:45:00 GMT",
-          "duration": "00:42:22",
-          "audioUrl": "https://anchor.fm/s/1057c8250/podcast/play/130632076/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F438350947-44100-2-3d6b20a409562.mp3"
-        },
-        {
-          "title": "Vines, Gorillas and Community: The Vinmusa Story in Rwanda | Jane Anson The Wine Podcast E44",
-          "pubDate": "Sat, 21 Nov 2026 10:45:00 GMT",
-          "duration": "00:57:25",
-          "audioUrl": "https://anchor.fm/s/1057c8250/podcast/play/129768921/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-19%2F437171380-44100-2-2606f9d437436.mp3"
-        },
-        {
-          "title": "Kevin Judd on Wild Ferments, Climate Change and 40 Years in Marlborough | Jane Anson The Wine Podcast E43",
-          "pubDate": "Sat, 07 Nov 2026 10:45:00 GMT",
-          "duration": "00:37:08",
-          "audioUrl": "https://anchor.fm/s/1057c8250/podcast/play/128810316/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-5%2F435916259-44100-2-fc2ef9b2413fa.mp3"
-        },
-        {
-          "title": "There's a Soul at Troplong Mondot - Jane Anson The Wine Podcast E42",
-          "pubDate": "Sat, 24 Oct 2026 10:45:00 GMT",
-          "duration": "00:59:15",
-          "audioUrl": "https://anchor.fm/s/1057c8250/podcast/play/127764749/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-20%2F434560934-44100-2-2f8c10410a19f.mp3"
-        }
-      ],
-      "beverageType": "wine"
-    },
-    {
       "name": "The Wonderful World of Wine (WWW)",
       "author": "Kim Simone And Mark Lenzi",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/22/e3/aa/22e3aa3a-d9ea-6ee2-690b-e9200a5b3f0b/mza_13692246030328177292.jpg/600x600bb.jpg",
@@ -816,120 +902,34 @@
       "regions": [],
       "episodes": [
         {
-          "title": "Viti Daily - 18/12/26 - Fungal Inoculation, UAV's, Ai - Merry Xmas & Happy New Year.",
+          "title": "Fungal Innoculation, UAV's, Ai Use I Viti Daily",
           "pubDate": "Fri, 18 Dec 2026 04:40:00 +0900",
           "duration": "335",
           "audioUrl": "https://mcdn.podbean.com/mf/web/hcsez5jzigu5jq6b/Viti_Daily_-_18_12_26b98j6.mp3"
         },
         {
-          "title": "Viti Daily - 17/12/26 - Drone Spraying, Shoot Tip Management, Berry Skins and more!",
+          "title": "Drone Spraying, Shoot Tip Management, Berry Skins I Viti Daily",
           "pubDate": "Thu, 17 Dec 2026 04:07:00 +0900",
           "duration": "327",
           "audioUrl": "https://mcdn.podbean.com/mf/web/cg7yvn99n4iakzib/Viti_Daily_-_17_12_26aglwx.mp3"
         },
         {
-          "title": "Viti Daily - 16/12/26 - Soil Compaction, Wine Lees, Deficit Irrigation and more!",
+          "title": "Soil Compaction, Wine Lees, Deficit Irrigation I Viti Daily",
           "pubDate": "Wed, 16 Dec 2026 04:13:00 +0900",
           "duration": "312",
           "audioUrl": "https://mcdn.podbean.com/mf/web/bxqhxrvwad3e374d/Viti_Daily_-_16_12_2684f9z.mp3"
         },
         {
-          "title": "Viti Daily - 15/12/26 - Climate Indices, Wine Faults, Saline Tolerance and more!",
+          "title": "Climate Indices, Wine Faults, Saline Tolerance I Viti Daily",
           "pubDate": "Tue, 15 Dec 2026 04:26:00 +0900",
           "duration": "332",
           "audioUrl": "https://mcdn.podbean.com/mf/web/z8tcemt3f97netr4/Viti_Daily_-_15_12_2693a9i.mp3"
         },
         {
-          "title": "Viti Daily - 14/12/26 - Anti-transpirants, Foliar Magnesium Use, Organic Nutrition and more!",
+          "title": "Anti-transpirants, Foliar Magnesium Use, Organic Nutrition I Viti Daily",
           "pubDate": "Mon, 14 Dec 2026 04:23:00 +0900",
           "duration": "347",
           "audioUrl": "https://mcdn.podbean.com/mf/web/ue9btx7iv95jqtcp/Viti_Daily_-_14_12_26aja7w.mp3"
-        }
-      ],
-      "beverageType": "wine"
-    },
-    {
-      "name": "Terroir & Adiletten - Der Weinpodcast",
-      "author": "Willi Schlögl, Curly & pleasure*",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/6e/06/0b/6e060bae-2de7-a4e3-944e-3c17c8582a87/mza_8336933044520172988.jpg/600x600bb.jpg",
-      "description": "",
-      "categories": [
-        "Winemaking & Viticulture"
-      ],
-      "regions": [],
-      "episodes": [
-        {
-          "title": "8: DIE WEIN-WG: Süßer die Gläser nie klingen - mit Michael Stiel",
-          "pubDate": "Wed, 16 Dec 2026 23:00:00 +0000",
-          "duration": "8103",
-          "audioUrl": "https://audio.podigee-cdn.net/2681763-m-1f8cd705121833ada06d5a3d39651162.mp3?source=feed"
-        },
-        {
-          "title": "229: O du heiliges Blaufränkischland - mit Francesca Gesellmann und Pirmin Winklhofer",
-          "pubDate": "Wed, 09 Dec 2026 23:00:00 +0000",
-          "duration": "7476",
-          "audioUrl": "https://audio.podigee-cdn.net/2673262-m-81b00ae4fb21e642a650824afe07a98a.mp3?source=feed"
-        },
-        {
-          "title": "3: ungefiltert: Rosige Zeiten - mit Magdalena Wetschka",
-          "pubDate": "Wed, 02 Dec 2026 23:00:00 +0000",
-          "duration": "4106",
-          "audioUrl": "https://audio.podigee-cdn.net/2666680-m-b3fd27c990afa17ab39acea7e053549b.mp3?source=feed"
-        },
-        {
-          "title": "228: Die Käpt’n Wohlmuths - mit Gerhard und Marion Wohlmuth",
-          "pubDate": "Wed, 25 Nov 2026 23:00:00 +0000",
-          "duration": "7323",
-          "audioUrl": "https://audio.podigee-cdn.net/2660259-m-57ab2797f16f6a67de34c09818131f7a.mp3?source=feed"
-        },
-        {
-          "title": "227: Afterparty im Steilhang - mit Nik Weis",
-          "pubDate": "Wed, 18 Nov 2026 23:00:00 +0000",
-          "duration": "7945",
-          "audioUrl": "https://audio.podigee-cdn.net/2654198-m-923f17ef2a044279989f37b9a33385d4.mp3?source=feed"
-        }
-      ],
-      "beverageType": "wine"
-    },
-    {
-      "name": "Got Somme : Master Sommelier's Wine Podcast",
-      "author": "SESSION in PROGRESS",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/a9/3c/a8/a93ca8c3-b3be-db0a-43cc-82bbcfe568f5/mza_933604840742218364.jpg/600x600bb.jpg",
-      "description": "",
-      "categories": [
-        "Tasting & Sommelier"
-      ],
-      "regions": [],
-      "episodes": [
-        {
-          "title": "$40 vs $1,300 Wine! Our Wines of the Year 2026",
-          "pubDate": "Wed, 16 Dec 2026 18:22:00 GMT",
-          "duration": "00:18:10",
-          "audioUrl": "https://anchor.fm/s/10e234218/podcast/play/131264816/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-12%2F439220905-44100-2-e7d3706e3b6d18.mp3"
-        },
-        {
-          "title": "You're Serving Wine at the Wrong Temperature",
-          "pubDate": "Thu, 03 Dec 2026 00:00:00 GMT",
-          "duration": "00:17:25",
-          "audioUrl": "https://anchor.fm/s/10e234218/podcast/play/130543896/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-2%2F438223417-44100-2-f94bf78bf0323.mp3"
-        },
-        {
-          "title": "Can Cheap Wine Actually Get Better With Age?",
-          "pubDate": "Wed, 18 Nov 2026 23:05:00 GMT",
-          "duration": "00:20:25",
-          "audioUrl": "https://anchor.fm/s/10e234218/podcast/play/129711490/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-18%2F437090287-44100-2-7c2dcb4726dee.mp3"
-        },
-        {
-          "title": "We Hid One Champagne Among 4 Sparkling Wines",
-          "pubDate": "Wed, 04 Nov 2026 23:30:00 GMT",
-          "duration": "00:14:15",
-          "audioUrl": "https://anchor.fm/s/10e234218/podcast/play/128734572/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-4%2F435821419-44100-2-32316e2095cc2.mp3"
-        },
-        {
-          "title": "Should You Drink That 'Old' Bottle Now?",
-          "pubDate": "Wed, 21 Oct 2026 13:37:00 GMT",
-          "duration": "00:16:21",
-          "audioUrl": "https://anchor.fm/s/10e234218/podcast/play/124417479/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-19%2F430108134-44100-2-dc75826adceb8.mp3"
         }
       ],
       "beverageType": "wine"
@@ -978,49 +978,6 @@
       "beverageType": "wine"
     },
     {
-      "name": "Inside Winemaking - the art and science of growing grapes and crafting wine",
-      "author": "Jim Duane: Winemaker, Grape-grower, and Wine Educator",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/de/36/2c/de362c99-57f1-5dec-2139-534327421fba/mza_12479071518656272860.png/600x600bb.jpg",
-      "description": "",
-      "categories": [
-        "Winemaking & Viticulture"
-      ],
-      "regions": [],
-      "episodes": [
-        {
-          "title": "227: Jan Krupp - Krupp Brothers",
-          "pubDate": "Tue, 15 Dec 2026 09:00:00 +0000",
-          "duration": "01:02:07",
-          "audioUrl": "https://traffic.libsyn.com/secure/insidewinemaking/Inside_Winemaking_227_Jan_Krupp_-_Krupp_Brothers.mp3?dest-id=208658"
-        },
-        {
-          "title": "226 Richie Allen - Rombauer Vineyards",
-          "pubDate": "Tue, 01 Dec 2026 09:00:00 +0000",
-          "duration": "56:03",
-          "audioUrl": "https://traffic.libsyn.com/secure/insidewinemaking/Inside_Winemaking_226_Richie_Allen_-_Rombauer_Vineyards.mp3?dest-id=208658"
-        },
-        {
-          "title": "225: Masatoshi Max Hara - Peake Ranch",
-          "pubDate": "Tue, 17 Nov 2026 09:00:00 +0000",
-          "duration": "59:58",
-          "audioUrl": "https://traffic.libsyn.com/secure/insidewinemaking/Inside_Winemaking_225_Masatoshi_Max_Hara_-_Peake_Ranch.mp3?dest-id=208658"
-        },
-        {
-          "title": "224: Fermentation Step by Step",
-          "pubDate": "Tue, 27 Oct 2026 09:00:00 +0000",
-          "duration": "01:02:05",
-          "audioUrl": "https://traffic.libsyn.com/secure/insidewinemaking/Inside_Winemaking_224_Fermentation_Step_by_Step.mp3?dest-id=208658"
-        },
-        {
-          "title": "223: Ry Richards - Chappellet Winery",
-          "pubDate": "Tue, 06 Oct 2026 08:00:00 +0000",
-          "duration": "55:18",
-          "audioUrl": "https://traffic.libsyn.com/secure/insidewinemaking/Inside_Winemaking_222_Ry_Richards_-_Chappellet_Winery.mp3?dest-id=208658"
-        }
-      ],
-      "beverageType": "wine"
-    },
-    {
       "name": "Everyday Sommelier - Wine Stories with Kristi Mayfield",
       "author": "Kristi Mayfield | Everyday Sommelier",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b5/3f/a4/b53fa4ca-b3b4-1637-cd6b-16138a81e75e/mza_6108881856601376534.jpg/600x600bb.jpg",
@@ -1059,49 +1016,6 @@
           "pubDate": "Tue, 21 Apr 2026 02:00:00 -0500",
           "duration": "2049",
           "audioUrl": "https://www.buzzsprout.com/2417779/episodes/19049473-eliminate-business-dinner-anxiety-with-wine-and-etiquette.mp3"
-        }
-      ],
-      "beverageType": "wine"
-    },
-    {
-      "name": "USA Soccercast",
-      "author": "Donald Wine II",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8a/88/16/8a8816b1-0144-6359-5f1e-1ce8e9dee6a5/mza_4864491420406029050.jpg/600x600bb.jpg",
-      "description": "",
-      "categories": [
-        "Wines by Region"
-      ],
-      "regions": [],
-      "episodes": [
-        {
-          "title": "#207 - Women’s World Cup Draw reactions!",
-          "pubDate": "Sat, 12 Dec 2026 16:28:20 +0000",
-          "duration": "1381",
-          "audioUrl": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77010558/usas_207.mp3"
-        },
-        {
-          "title": "#206 - USWNT mentality woes, USL in trouble",
-          "pubDate": "Fri, 04 Dec 2026 16:45:06 +0000",
-          "duration": "2083",
-          "audioUrl": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76857824/usas_206.mp3"
-        },
-        {
-          "title": "#205 - Concacaf W Championship Begins",
-          "pubDate": "Fri, 27 Nov 2026 00:00:00 +0000",
-          "duration": "1058",
-          "audioUrl": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76666501/rrtet2079964341.mp3"
-        },
-        {
-          "title": "#204 - Coaching candidates and Copa América",
-          "pubDate": "Wed, 25 Nov 2026 23:04:00 +0000",
-          "duration": "1376",
-          "audioUrl": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76666504/rrtet2460642063.mp3"
-        },
-        {
-          "title": "#203 - Is Pochettino leaving for Manchester United?",
-          "pubDate": "Thu, 12 Nov 2026 04:33:00 +0000",
-          "duration": "1650",
-          "audioUrl": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76666502/rrtet1740074502.mp3"
         }
       ],
       "beverageType": "wine"
@@ -2205,6 +2119,49 @@
       "beverageType": "wine"
     },
     {
+      "name": "The Northern Wine Guy Podcast Show",
+      "author": "Andrew Lofthouse",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/be/f9/f4/bef9f419-9a6d-c676-e3b2-5c40322ee092/mza_8944685370373225044.jpg/600x600bb.jpg",
+      "description": "",
+      "categories": [
+        "Grape Varieties"
+      ],
+      "regions": [],
+      "episodes": [
+        {
+          "title": "What Bottle Is On Your Table, Tonight? Ep 26 Featuring Sam Caporn MW",
+          "pubDate": "Thu, 13 Nov 2025 14:00:00 +0000",
+          "duration": "2105",
+          "audioUrl": "https://www.buzzsprout.com/2291200/episodes/18184732-what-bottle-is-on-your-table-tonight-ep-26-featuring-sam-caporn-mw.mp3"
+        },
+        {
+          "title": "What Bottle Is On Your Table, Tonight? Episode 25 Featuring Amy Wislocki",
+          "pubDate": "Tue, 21 Oct 2025 00:00:00 +0100",
+          "duration": "1954",
+          "audioUrl": "https://www.buzzsprout.com/2291200/episodes/18015296-what-bottle-is-on-your-table-tonight-episode-25-featuring-amy-wislocki.mp3"
+        },
+        {
+          "title": "What Bottle Is On Your Table, Tonight? Ep 24 Featuring Heather Daenitz",
+          "pubDate": "Mon, 06 Oct 2025 12:00:00 +0100",
+          "duration": "2267",
+          "audioUrl": "https://www.buzzsprout.com/2291200/episodes/17844807-what-bottle-is-on-your-table-tonight-ep-24-featuring-heather-daenitz.mp3"
+        },
+        {
+          "title": "What Bottle Is On Your Table, Tonight? Ep 23 Featuring Justin Martindale MW",
+          "pubDate": "Mon, 15 Sep 2025 08:00:00 +0100",
+          "duration": "2304",
+          "audioUrl": "https://www.buzzsprout.com/2291200/episodes/17844753-what-bottle-is-on-your-table-tonight-ep-23-featuring-justin-martindale-mw.mp3"
+        },
+        {
+          "title": "What Bottle Is On Your Table Tonight? Ep 22 Feat Laura Jewell MW",
+          "pubDate": "Tue, 16 Jul 2024 17:00:00 +0100",
+          "duration": "2485",
+          "audioUrl": "https://www.buzzsprout.com/2291200/episodes/15423434-what-bottle-is-on-your-table-tonight-ep-22-feat-laura-jewell-mw.mp3"
+        }
+      ],
+      "beverageType": "wine"
+    },
+    {
       "name": "Wine Chilla Collective",
       "author": "Sounds By Lennon",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource211/v4/c8/18/51/c8185187-9981-64f8-9880-9249fedb8f90/8adad93e-4b99-4fa1-8f8c-86149b49472e.jpg/600x600bb.jpg",
@@ -2959,6 +2916,25 @@
           "pubDate": "Thu, 27 Oct 2022 15:46:07 GMT",
           "duration": "00:15:19",
           "audioUrl": "https://anchor.fm/s/20227444/podcast/play/59669611/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-9-27%2Fec6cc9cd-f04c-29b4-3cd3-df65263d19b7.mp3"
+        }
+      ],
+      "beverageType": "wine"
+    },
+    {
+      "name": "The Wine Money Show",
+      "author": "Ian Weiner",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/86/d4/7d/86d47dd9-b060-585c-8292-d3ec0ef13c7d/mza_3716894973465617402.jpg/600x600bb.jpg",
+      "description": "",
+      "categories": [
+        "Wine Collecting & Investment"
+      ],
+      "regions": [],
+      "episodes": [
+        {
+          "title": "The Wine Hike - A Conversation with Eric Scruggs Part 1 ",
+          "pubDate": "Mon, 05 Jun 2023 12:54:24 GMT",
+          "duration": "1908",
+          "audioUrl": "https://content.rss.com/episodes/213207/981090/winemoney/2023_06_05_16_16_28_566be4e9-4425-4d8e-8910-fb4d2b27c64b.mp3"
         }
       ],
       "beverageType": "wine"
